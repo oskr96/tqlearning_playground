@@ -46,7 +46,7 @@ class tabular_qlearning():
         # Explotar (seleccionar la mejor acción según los Q-values)
         q_values = [self.get_qvalue(state, a) for a in legal_actions]
         max_q = max(q_values)
-        return self.agent_rng.choice([a for a, q in zip(legal_actions, q_values) if q == max_q])
+        return str(self.agent_rng.choice([a for a, q in zip(legal_actions, q_values) if q == max_q]))
 
     # Retornar la Qtable
     def get_qtable(self):
