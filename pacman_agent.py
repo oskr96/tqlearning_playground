@@ -107,9 +107,9 @@ class pacman_agent():
         self.state['position'] = (0, 0)
         # Dirección por defecto del pacman
         if self.initial_orientation not in self.directions:
-            self.state['direction'] = self.rng.choice(self.directions) # Elegir la orientacion al azar
+            self.state['direction'] = str(self.rng.choice(self.directions)) # Elegir la orientacion al azar
         else:
-            self.state['direction'] = self.initial_orientation # Orientacion inicial
+            self.state['direction'] = str(self.initial_orientation) # Orientacion inicial
         self.state['status'] = 'alive'
 
     # Metodo que actualiza las posiciones de los obstaculos
@@ -236,6 +236,8 @@ class pacman_agent():
 
     # Metodo para ejecutar una acción
     def execute_action(self, action):
+        action = str(action)
+
         # Verificar si la acción es válida antes de ejecutarla
         if action not in self.get_possible_actions():
             raise ValueError(f"Invalid action: {action}")

@@ -41,7 +41,7 @@ class tabular_qlearning():
             return None
         # Explorar
         if self.agent_rng.random() < self.epsilon:
-            return self.agent_rng.choice(legal_actions)
+            return str(self.agent_rng.choice(legal_actions))
         
         # Explotar (seleccionar la mejor acción según los Q-values)
         q_values = [self.get_qvalue(state, a) for a in legal_actions]
