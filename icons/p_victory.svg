@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="100%" height="100%">
+  <defs>
+    
+    <clipPath id="clip-left-track">
+      <rect x="20" y="76" width="52" height="224" rx="14" />
+    </clipPath>
+    <clipPath id="clip-right-track">
+      <rect x="184" y="76" width="52" height="224" rx="14" />
+    </clipPath>
+    <clipPath id="clip-hull">
+      <rect x="64" y="96" width="128" height="190" rx="8" />
+    </clipPath>
+    <clipPath id="clip-turret">
+      <rect x="78" y="142" width="100" height="106" rx="16" />
+    </clipPath>
+    <clipPath id="clip-hatch">
+      <path d="M124 162 h34 v20 a17 17 0 0 1 -34 0 z" />
+    </clipPath>
+    <clipPath id="clip-barrel">
+      <rect x="118" y="10" width="20" height="86" rx="6" />
+    </clipPath>
+
+    
+    <g id="laurel-leaf">
+      <path d="M0 0 C-9 -5 -10 -17 0 -25 C10 -17 9 -5 0 0 Z" fill="#8bc942" stroke="#080a06" stroke-width="3.2" stroke-linejoin="round" />
+      <path d="M0 0 C4.5 -5 5.5 -17 0 -25 C10 -17 9 -5 0 0 Z" fill="#5e9428" stroke="none" />
+      <path d="M0 0 C-9 -5 -10 -17 0 -25 C10 -17 9 -5 0 0 Z" fill="none" stroke="#080a06" stroke-width="3.2" stroke-linejoin="round" />
+      <line x1="0" y1="-2" x2="0" y2="-20" stroke="#080a06" stroke-width="1.8" stroke-linecap="round" />
+    </g>
+  </defs>
+
+  
+  <g id="laurel-wreath">
+    
+    <path d="M180 282 C92 276 58 202 76 124 C83 96 98 76 116 64" fill="none" stroke="#080a06" stroke-width="6" stroke-linecap="round" />
+    <path d="M180 282 C92 276 58 202 76 124 C83 96 98 76 116 64" fill="none" stroke="#4f8224" stroke-width="2.5" stroke-linecap="round" />
+
+    
+    <path d="M180 282 C268 276 302 202 284 124 C277 96 262 76 244 64" fill="none" stroke="#080a06" stroke-width="6" stroke-linecap="round" />
+    <path d="M180 282 C268 276 302 202 284 124 C277 96 262 76 244 64" fill="none" stroke="#4f8224" stroke-width="2.5" stroke-linecap="round" />
+
+    
+    <use href="#laurel-leaf" transform="translate(154, 276) rotate(-66)" />
+    <use href="#laurel-leaf" transform="translate(160, 271) rotate(-32)" />
+    <use href="#laurel-leaf" transform="translate(128, 265) rotate(-78)" />
+    <use href="#laurel-leaf" transform="translate(135, 259) rotate(-44)" />
+    <use href="#laurel-leaf" transform="translate(105, 247) rotate(-90)" />
+    <use href="#laurel-leaf" transform="translate(112, 240) rotate(-56)" />
+    <use href="#laurel-leaf" transform="translate(86, 222) rotate(-102)" />
+    <use href="#laurel-leaf" transform="translate(94, 214) rotate(-68)" />
+    <use href="#laurel-leaf" transform="translate(74, 192) rotate(-114)" />
+    <use href="#laurel-leaf" transform="translate(82, 183) rotate(-80)" />
+    <use href="#laurel-leaf" transform="translate(69, 158) rotate(-124)" />
+    <use href="#laurel-leaf" transform="translate(78, 149) rotate(-90)" />
+    <use href="#laurel-leaf" transform="translate(72, 123) rotate(-134)" />
+    <use href="#laurel-leaf" transform="translate(82, 115) rotate(-100)" />
+    <use href="#laurel-leaf" transform="translate(84, 92) rotate(-142)" />
+    <use href="#laurel-leaf" transform="translate(95, 85) rotate(-108)" />
+    <use href="#laurel-leaf" transform="translate(103, 70) rotate(-148)" />
+    <use href="#laurel-leaf" transform="translate(115, 65) rotate(-114)" />
+
+    
+    <use href="#laurel-leaf" transform="translate(206, 276) rotate(66)" />
+    <use href="#laurel-leaf" transform="translate(200, 271) rotate(32)" />
+    <use href="#laurel-leaf" transform="translate(232, 265) rotate(78)" />
+    <use href="#laurel-leaf" transform="translate(225, 259) rotate(44)" />
+    <use href="#laurel-leaf" transform="translate(255, 247) rotate(90)" />
+    <use href="#laurel-leaf" transform="translate(248, 240) rotate(56)" />
+    <use href="#laurel-leaf" transform="translate(274, 222) rotate(102)" />
+    <use href="#laurel-leaf" transform="translate(266, 214) rotate(68)" />
+    <use href="#laurel-leaf" transform="translate(286, 192) rotate(114)" />
+    <use href="#laurel-leaf" transform="translate(278, 183) rotate(80)" />
+    <use href="#laurel-leaf" transform="translate(291, 158) rotate(124)" />
+    <use href="#laurel-leaf" transform="translate(282, 149) rotate(90)" />
+    <use href="#laurel-leaf" transform="translate(288, 123) rotate(134)" />
+    <use href="#laurel-leaf" transform="translate(278, 115) rotate(100)" />
+    <use href="#laurel-leaf" transform="translate(276, 92) rotate(142)" />
+    <use href="#laurel-leaf" transform="translate(265, 85) rotate(108)" />
+    <use href="#laurel-leaf" transform="translate(257, 70) rotate(148)" />
+    <use href="#laurel-leaf" transform="translate(245, 65) rotate(114)" />
+
+    
+    <g transform="translate(180, 282)">
+      <polygon points="0,-20 5.8,-6.5 20.5,-6.2 8.8,2.8 13,17 0,8.5 -13,17 -8.8,2.8 -20.5,-6.2 -5.8,-6.5" fill="#ffd426" stroke="#080a06" stroke-width="4" stroke-linejoin="round" />
+      <polygon points="0,-20 5.8,-6.5 20.5,-6.2 8.8,2.8 13,17 0,8.5" fill="#e5a914" stroke="none" />
+      <polygon points="0,-20 5.8,-6.5 20.5,-6.2 8.8,2.8 13,17 0,8.5 -13,17 -8.8,2.8 -20.5,-6.2 -5.8,-6.5" fill="none" stroke="#080a06" stroke-width="4" stroke-linejoin="round" />
+    </g>
+  </g>
+
+  
+  
+  <g transform="translate(180, 178) scale(0.55) translate(-165, -128)">
+    <g transform="translate(320, 0) rotate(90)">
+      
+      <g>
+        <rect x="118" y="10" width="20" height="86" rx="6" fill="#525252" />
+        <rect x="128" y="10" width="10" height="86" fill="#3d3d3d" clip-path="url(#clip-barrel)" />
+        <rect x="118" y="10" width="20" height="86" rx="6" fill="none" stroke="#080a06" stroke-width="10" stroke-linejoin="round" />
+      </g>
+
+      
+      <g>
+        <rect x="20" y="76" width="52" height="224" rx="14" fill="#2f8530" />
+        <g clip-path="url(#clip-left-track)">
+          <rect x="54" y="76" width="18" height="224" fill="#216622" />
+          <rect x="20" y="138" width="52" height="22" fill="#8bc942" />
+          <rect x="54" y="138" width="18" height="22" fill="#6ea630" />
+          <rect x="20" y="176" width="52" height="22" fill="#8bc942" />
+          <rect x="54" y="176" width="18" height="22" fill="#6ea630" />
+          <rect x="20" y="214" width="52" height="22" fill="#8bc942" />
+          <rect x="54" y="214" width="18" height="22" fill="#6ea630" />
+
+          <line x1="20" y1="138" x2="72" y2="138" stroke="#080a06" stroke-width="6" />
+          <line x1="20" y1="160" x2="72" y2="160" stroke="#080a06" stroke-width="6" />
+          <line x1="20" y1="176" x2="72" y2="176" stroke="#080a06" stroke-width="6" />
+          <line x1="20" y1="198" x2="72" y2="198" stroke="#080a06" stroke-width="6" />
+          <line x1="20" y1="214" x2="72" y2="214" stroke="#080a06" stroke-width="6" />
+          <line x1="20" y1="236" x2="72" y2="236" stroke="#080a06" stroke-width="6" />
+        </g>
+        <rect x="30" y="94" width="8" height="16" rx="4" fill="#080a06" />
+        <rect x="46" y="94" width="8" height="16" rx="4" fill="#080a06" />
+        <rect x="30" y="266" width="8" height="16" rx="4" fill="#080a06" />
+        <rect x="46" y="266" width="8" height="16" rx="4" fill="#080a06" />
+        <rect x="20" y="76" width="52" height="224" rx="14" fill="none" stroke="#080a06" stroke-width="10" />
+      </g>
+
+      
+      <g>
+        <rect x="184" y="76" width="52" height="224" rx="14" fill="#2f8530" />
+        <g clip-path="url(#clip-right-track)">
+          <rect x="218" y="76" width="18" height="224" fill="#216622" />
+          <rect x="184" y="138" width="52" height="22" fill="#8bc942" />
+          <rect x="218" y="138" width="18" height="22" fill="#6ea630" />
+          <rect x="184" y="176" width="52" height="22" fill="#8bc942" />
+          <rect x="218" y="176" width="18" height="22" fill="#6ea630" />
+          <rect x="184" y="214" width="52" height="22" fill="#8bc942" />
+          <rect x="218" y="214" width="18" height="22" fill="#6ea630" />
+
+          <line x1="184" y1="138" x2="236" y2="138" stroke="#080a06" stroke-width="6" />
+          <line x1="184" y1="160" x2="236" y2="160" stroke="#080a06" stroke-width="6" />
+          <line x1="184" y1="176" x2="236" y2="176" stroke="#080a06" stroke-width="6" />
+          <line x1="184" y1="198" x2="236" y2="198" stroke="#080a06" stroke-width="6" />
+          <line x1="184" y1="214" x2="236" y2="214" stroke="#080a06" stroke-width="6" />
+          <line x1="184" y1="236" x2="236" y2="236" stroke="#080a06" stroke-width="6" />
+        </g>
+        <rect x="202" y="94" width="8" height="16" rx="4" fill="#080a06" />
+        <rect x="218" y="94" width="8" height="16" rx="4" fill="#080a06" />
+        <rect x="202" y="266" width="8" height="16" rx="4" fill="#080a06" />
+        <rect x="218" y="266" width="8" height="16" rx="4" fill="#080a06" />
+        <rect x="184" y="76" width="52" height="224" rx="14" fill="none" stroke="#080a06" stroke-width="10" />
+      </g>
+
+      
+      <g>
+        <rect x="64" y="96" width="128" height="190" rx="8" fill="#8bc942" />
+        <g clip-path="url(#clip-hull)">
+          <rect x="174" y="96" width="18" height="190" fill="#6ea630" />
+          <path d="M90 286 v-16 a12 12 0 0 1 24 0 v16 z" fill="#46a347" stroke="#080a06" stroke-width="7" />
+          <path d="M142 286 v-16 a12 12 0 0 1 24 0 v16 z" fill="#2f8530" stroke="#080a06" stroke-width="7" />
+        </g>
+        <rect x="64" y="96" width="128" height="190" rx="8" fill="none" stroke="#080a06" stroke-width="10" />
+      </g>
+
+      
+      <g>
+        <rect x="108" y="104" width="40" height="38" rx="8" fill="#46a347" />
+        <rect x="134" y="104" width="14" height="38" fill="#2f8530" />
+        <rect x="108" y="104" width="40" height="38" rx="8" fill="none" stroke="#080a06" stroke-width="8" />
+        <line x1="108" y1="122" x2="148" y2="122" stroke="#080a06" stroke-width="6" />
+      </g>
+
+      
+      <g>
+        <rect x="78" y="142" width="100" height="106" rx="16" fill="#46a347" />
+        <g clip-path="url(#clip-turret)">
+          <rect x="160" y="142" width="18" height="106" fill="#2f8530" />
+          <rect x="94" y="166" width="8" height="16" rx="4" fill="#080a06" />
+          <rect x="94" y="190" width="8" height="16" rx="4" fill="#080a06" />
+          <rect x="94" y="214" width="8" height="16" rx="4" fill="#080a06" />
+
+          <g>
+            <path d="M124 162 h34 v20 a17 17 0 0 1 -34 0 z" fill="#b3a31d" />
+            <g clip-path="url(#clip-hatch)">
+              <rect x="148" y="162" width="10" height="38" fill="#8f8214" />
+            </g>
+            <path d="M124 162 h34 v20 a17 17 0 0 1 -34 0 z" fill="none" stroke="#080a06" stroke-width="8" stroke-linejoin="round" />
+          </g>
+
+          <circle cx="141" cy="221" r="14" fill="#46a347" stroke="#080a06" stroke-width="8" />
+          <circle cx="141" cy="221" r="5" fill="#e6e135" />
+        </g>
+        <rect x="78" y="142" width="100" height="106" rx="16" fill="none" stroke="#080a06" stroke-width="9" />
+      </g>
+    </g>
+  </g>
+
+  
+  <g id="victory-crown" transform="translate(180, 48)">
+    <path d="M-38 22 L-46 -12 L-20 4 L0 -20 L20 4 L46 -12 L38 22 Z" fill="#ffd426" stroke="#080a06" stroke-width="6" stroke-linejoin="round" />
+    <path d="M0 -20 L20 4 L46 -12 L38 22 L12 22 L4 -2 Z" fill="#e5a914" stroke="none" />
+    <path d="M-38 22 L-46 -12 L-20 4 L0 -20 L20 4 L46 -12 L38 22 Z" fill="none" stroke="#080a06" stroke-width="6" stroke-linejoin="round" />
+    <rect x="-38" y="11" width="76" height="11" rx="3.5" fill="#ffbe19" stroke="#080a06" stroke-width="5" />
+    <circle cx="0" cy="16.5" r="3.2" fill="#e63928" />
+    <circle cx="-19" cy="16.5" r="2.8" fill="#2b8be6" />
+    <circle cx="19" cy="16.5" r="2.8" fill="#2b8be6" />
+    <circle cx="-46" cy="-14" r="4" fill="#ffe866" stroke="#080a06" stroke-width="3.5" />
+    <circle cx="0" cy="-22" r="4.8" fill="#ffe866" stroke="#080a06" stroke-width="3.5" />
+    <circle cx="46" cy="-14" r="4" fill="#ffe866" stroke="#080a06" stroke-width="3.5" />
+  </g>
+</svg>

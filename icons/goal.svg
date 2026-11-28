@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="100%" height="100%">
+  <defs>
+    
+    <clipPath id="clip-star">
+      <path d="M180 28 C186 28 190 32 193 38 L211 76 L252 82 C260 83 265 88 265 95 C265 100 262 104 257 109 L227 138 L234 179 C235 186 232 192 226 194 C221 196 216 195 210 192 L180 176 L150 192 C144 195 139 196 134 194 C128 192 125 186 126 179 L133 138 L103 109 C98 104 95 100 95 95 C95 88 100 83 108 82 L149 76 L167 38 C170 32 174 28 180 28 Z" />
+    </clipPath>
+
+    
+    <clipPath id="clip-banner">
+      <rect x="96" y="160" width="168" height="68" rx="8" />
+    </clipPath>
+
+    
+    <clipPath id="clip-tail-left">
+      <path d="M36 214 L98 214 L98 274 L36 274 C31 274 28 270 28 265 L28 256 L50 244 L28 232 L28 223 C28 218 31 214 36 214 Z" />
+    </clipPath>
+
+    
+    <clipPath id="clip-tail-right">
+      <path d="M262 214 L324 214 C329 214 332 218 332 223 L332 232 L310 244 L332 256 L332 265 C332 270 329 274 324 274 L262 274 Z" />
+    </clipPath>
+  </defs>
+
+  
+  <g>
+    
+    <path d="M98 206 C58 196 40 156 44 106 C47 68 62 34 78 10" fill="none" stroke="#85bd2b" stroke-width="9" stroke-linecap="round" />
+
+    
+    <g transform="translate(66, 36) rotate(-18)">
+      <ellipse cx="0" cy="0" rx="16" ry="30" fill="#97d435" />
+      <path d="M-4 -29 A16 30 0 0 1 16 0 A16 30 0 0 1 -4 29 L-4 -29 Z" fill="#82bd28" />
+      <path d="M-12 -18 C-4 -10 -4 10 -12 18" fill="none" stroke="#b9eb60" stroke-width="5" stroke-linecap="round" opacity="0.7" />
+    </g>
+
+    
+    <g transform="translate(46, 98) rotate(-26)">
+      <ellipse cx="0" cy="0" rx="14" ry="26" fill="#a8e043" />
+      <path d="M0 -26 A14 26 0 0 1 0 26 C5 12 5 -12 0 -26 Z" fill="#86bd2a" />
+      <ellipse cx="-4" cy="-2" rx="4.5" ry="13" fill="#c7f277" opacity="0.75" />
+    </g>
+    <g transform="translate(68, 92) rotate(22)">
+      <ellipse cx="0" cy="0" rx="14" ry="25" fill="#97d435" />
+      <path d="M0 -25 A14 25 0 0 1 0 25 C5 12 5 -12 0 -25 Z" fill="#7ab324" />
+      <ellipse cx="-4" cy="-2" rx="4" ry="12" fill="#b8e85d" opacity="0.65" />
+    </g>
+
+    
+    <g transform="translate(44, 152) rotate(-32)">
+      <ellipse cx="0" cy="0" rx="14" ry="26" fill="#a8e043" />
+      <path d="M0 -26 A14 26 0 0 1 0 26 C5 12 5 -12 0 -26 Z" fill="#86bd2a" />
+      <ellipse cx="-4" cy="-2" rx="4.5" ry="13" fill="#c7f277" opacity="0.75" />
+    </g>
+    <g transform="translate(66, 146) rotate(26)">
+      <ellipse cx="0" cy="0" rx="14" ry="25" fill="#97d435" />
+      <path d="M0 -25 A14 25 0 0 1 0 25 C5 12 5 -12 0 -25 Z" fill="#7ab324" />
+      <ellipse cx="-4" cy="-2" rx="4" ry="12" fill="#b8e85d" opacity="0.65" />
+    </g>
+  </g>
+
+  
+  <g>
+    
+    <path d="M262 206 C302 196 320 156 316 106 C313 68 298 34 282 10" fill="none" stroke="#85bd2b" stroke-width="9" stroke-linecap="round" />
+
+    
+    <g transform="translate(294, 36) rotate(18)">
+      <ellipse cx="0" cy="0" rx="16" ry="30" fill="#97d435" />
+      <path d="M4 -29 A16 30 0 0 0 -16 0 A16 30 0 0 0 4 29 L4 -29 Z" fill="#a9e044" />
+      <ellipse cx="-5" cy="-2" rx="5" ry="15" fill="#c7f277" opacity="0.7" />
+    </g>
+
+    
+    <g transform="translate(314, 98) rotate(26)">
+      <ellipse cx="0" cy="0" rx="14" ry="26" fill="#97d435" />
+      <path d="M0 -26 A14 26 0 0 1 0 26 C5 12 5 -12 0 -26 Z" fill="#7ab324" />
+      <ellipse cx="-4" cy="-2" rx="4.5" ry="13" fill="#b8e85d" opacity="0.65" />
+    </g>
+    <g transform="translate(292, 92) rotate(-22)">
+      <ellipse cx="0" cy="0" rx="14" ry="25" fill="#a8e043" />
+      <path d="M0 -25 A14 25 0 0 1 0 25 C5 12 5 -12 0 -25 Z" fill="#86bd2a" />
+      <ellipse cx="-4" cy="-2" rx="4" ry="12" fill="#c7f277" opacity="0.75" />
+    </g>
+
+    
+    <g transform="translate(316, 152) rotate(32)">
+      <ellipse cx="0" cy="0" rx="14" ry="26" fill="#97d435" />
+      <path d="M0 -26 A14 26 0 0 1 0 26 C5 12 5 -12 0 -26 Z" fill="#7ab324" />
+      <ellipse cx="-4" cy="-2" rx="4.5" ry="13" fill="#b8e85d" opacity="0.65" />
+    </g>
+    <g transform="translate(294, 146) rotate(-26)">
+      <ellipse cx="0" cy="0" rx="14" ry="25" fill="#a8e043" />
+      <path d="M0 -25 A14 25 0 0 1 0 25 C5 12 5 -12 0 -25 Z" fill="#86bd2a" />
+      <ellipse cx="-4" cy="-2" rx="4" ry="12" fill="#c7f277" opacity="0.75" />
+    </g>
+  </g>
+
+  
+  <g>
+    <path d="M36 214 L98 214 L98 274 L36 274 C31 274 28 270 28 265 L28 256 L50 244 L28 232 L28 223 C28 218 31 214 36 214 Z" fill="#ed5c5c" />
+    <g clip-path="url(#clip-tail-left)">
+      
+      <polygon points="98,214 98,242 74,228" fill="#c94343" />
+      <rect x="86" y="214" width="12" height="60" fill="#d94c4c" opacity="0.45" />
+    </g>
+  </g>
+
+  
+  <g>
+    <path d="M262 214 L324 214 C329 214 332 218 332 223 L332 232 L310 244 L332 256 L332 265 C332 270 329 274 324 274 L262 274 Z" fill="#ed5c5c" />
+    <g clip-path="url(#clip-tail-right)">
+      
+      <polygon points="262,214 262,242 286,228" fill="#c94343" />
+      <rect x="262" y="214" width="12" height="60" fill="#d94c4c" opacity="0.45" />
+    </g>
+  </g>
+
+  
+  <g>
+    <path d="M180 28 C186 28 190 32 193 38 L211 76 L252 82 C260 83 265 88 265 95 C265 100 262 104 257 109 L227 138 L234 179 C235 186 232 192 226 194 C221 196 216 195 210 192 L180 176 L150 192 C144 195 139 196 134 194 C128 192 125 186 126 179 L133 138 L103 109 C98 104 95 100 95 95 C95 88 100 83 108 82 L149 76 L167 38 C170 32 174 28 180 28 Z" fill="#ffd485" />
+    <g clip-path="url(#clip-star)">
+      
+      <path d="M180 20 C215 20 272 55 272 135 C272 175 245 200 215 202 C226 170 226 115 198 72 C190 58 184 42 180 20 Z" fill="#f7b43b" />
+      
+      <path d="M115 162 C135 152 155 156 170 166 C185 156 205 152 225 162 L225 198 L115 198 Z" fill="#fcbe51" opacity="0.7" />
+    </g>
+  </g>
+
+  
+  <g>
+    <rect x="96" y="160" width="168" height="68" rx="8" fill="#eb6060" />
+    <g clip-path="url(#clip-banner)">
+      
+      <rect x="96" y="160" width="168" height="10" fill="#f27272" opacity="0.65" />
+      
+      <rect x="96" y="212" width="168" height="16" fill="#d94c4c" />
+    </g>
+    
+    <rect x="132" y="187" width="96" height="13" rx="6.5" fill="#ffd68a" />
+  </g>
+</svg>
